@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="wwwroot\images\profilePics\" />
+    <Folder Include="wwwroot\images\Products\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.4" />
+  </ItemGroup>
+
+  <Target Name="EnsureNuGetAssetsFile"
+          BeforeTargets="ResolvePackageAssets"
+          Condition="'$(DesignTimeBuild)' != 'true' and !Exists('$(ProjectAssetsFile)')">
+    <MSBuild Projects="$(MSBuildProjectFullPath)" Targets="Restore" />
+  </Target>
+
+</Project>

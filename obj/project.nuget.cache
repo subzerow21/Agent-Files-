@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "vr2XOoqeG3A=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Elton\\Downloads\\NextHorizon-Next-master\\NextHorizon-Next\\NextHorizon\\NextHorizon.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Elton\\.nuget\\packages\\microsoft.entityframeworkcore\\10.0.4\\microsoft.entityframeworkcore.10.0.4.nupkg.sha512",
+    "C:\\Users\\Elton\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\10.0.4\\microsoft.entityframeworkcore.abstractions.10.0.4.nupkg.sha512",
+    "C:\\Users\\Elton\\.nuget\\packages\\microsoft.entityframeworkcore.analyzers\\10.0.4\\microsoft.entityframeworkcore.analyzers.10.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}
