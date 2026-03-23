@@ -143,7 +143,7 @@ namespace NextHorizon.Controllers
         public IActionResult Logistics() => View();
         public IActionResult Tasks() => View();
         public IActionResult ChallengeDetails() => View();
-        public IActionResult HelpCenter() => View();
+        public IActionResult HelpCenter() => RedirectToAction("HelpCenter", "Agent");
         public IActionResult Settings() => View();
         public IActionResult Notifications() => View();
 

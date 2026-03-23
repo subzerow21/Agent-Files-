@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Next Horizon</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    @await RenderSectionAsync("Styles", required: false)
+
+    <style>
+        :root {
+            --header-height: 60px;
+        }
+
+        body {
+            margin: 0;
+            background-color: #f8f9fa;
+            font-family: 'Poppins', sans-serif;
+            overflow: hidden;
+        }
+
+        .agent-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: var(--header-height);
+            background: #fff;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 18px;
+            z-index: 1000;
+        }
+
+        .agent-brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .agent-logo {
+            max-height: 34px;
+            width: auto;
+            display: block;
+        }
+
+        .agent-brand-label {
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .agent-user {
+            font-size: 11px;
+            font-weight: 600;
+            color: #555;
+            text-transform: uppercase;
+        }
+
+        .agent-content {
+            margin-top: var(--header-height);
+            height: calc(100vh - var(--header-height));
+        }
+    </style>
+</head>
+<body>
+    <header class="agent-header">
+        <div class="agent-brand">
+            <img src="~/images/new-logo.png" alt="Next Horizon" class="agent-logo"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+            <span class="agent-brand-label" style="display:none;">NEXT HORIZON</span>
+            <span class="agent-brand-label">Agent Portal - Help Center</span>
+        </div>
+        <div class="agent-user">Agent M. Rivera</div>
+    </header>
+
+    <main class="agent-content">
+        @RenderBody()
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

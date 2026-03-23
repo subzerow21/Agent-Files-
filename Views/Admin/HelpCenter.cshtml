@@ -13,6 +13,7 @@
 *@
 
 @{
+    Layout = "_AdminLayout";
     ViewData["Title"] = "Help Center";
     ViewData["HideFooter"] = true;
     ViewData["HideHeaderSearch"] = true;
@@ -1103,7 +1104,7 @@
 
     /* ── stubs ────────────────────────────────────────────────── */
     window.hcAttach   = function () { alert('Attach — connect to your file upload endpoint.'); };
-    window.hcTransfer = function () { alert('Transfer — connect to your agent assignment endpoint.'); };
+    window.hcTransfer = function () { window.location.href = '/Agent/HelpCenter'; };
     window.hcOpenNew  = function () { alert('New Ticket — connect to your ticket creation flow.'); };
 
     /* ── init ─────────────────────────────────────────────────── */
